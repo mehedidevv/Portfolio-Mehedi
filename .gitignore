@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+.env*
+.vercel
+
+# local / generated
+.DS_Store
+AGENTS.md
+CLAUDE.md
+mehedi-portfolio.html
