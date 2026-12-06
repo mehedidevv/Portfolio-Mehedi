@@ -18,6 +18,12 @@ export interface Project {
   links: ProjectLink[];
 }
 
+// Public address of the site. On Vercel it is filled in automatically from the production domain
+// (a custom domain once one is added); set NEXT_PUBLIC_SITE_URL to override it.
+const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+export const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ?? (vercelHost ? `https://${vercelHost}` : "http://localhost:3000");
+
 export const profile = {
   name: "Mehedi Hasan",
   role: "Software Developer",

@@ -25,6 +25,13 @@ Import the repository and use the Next.js framework preset.
 If you reuse the old Flutter project on Vercel, change its framework preset and
 clear the `build/web` output directory override.
 
+SEO: page title, description, Open Graph image and Person structured data are in
+`src/app/layout.tsx`; `robots.txt` and `sitemap.xml` come from `src/app/robots.ts` and
+`src/app/sitemap.ts`. The site address (`siteUrl` in `src/data/portfolio.ts`) is taken from
+Vercel's production domain at build time, so adding a custom domain needs no code change;
+set `NEXT_PUBLIC_SITE_URL` to override it. After the first deploy, add the site to Google
+Search Console and submit `/sitemap.xml`.
+
 ## Edit content
 
 - Text, links, projects: `src/data/portfolio.ts`
